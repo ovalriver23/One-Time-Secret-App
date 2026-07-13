@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SecretOnceApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+faec45f2da636a27e382e133962136280d4bc9ab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd4803dd71b15722826675b25d6c62f768e83ce1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SecretOnceApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SecretOnceApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+
+    <!-- Sadece geliştirme backend'imiz (10.0.2.2) için: dev sertifikasına güven -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <trust-anchors>
+            <certificates src="@raw/dev_cert" />
+        </trust-anchors>
+    </domain-config>
+
+    <!-- Bunların dışındaki tüm trafik için: sadece system CA'lar geçerli, cleartext tamamen yasak -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+</network-security-config>

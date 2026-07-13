@@ -300,7 +300,7 @@ fun loginAndStoreSecurely(
         val body = json.toRequestBody("application/json".toMediaType())
 
         val request = Request.Builder()
-            .url("http://10.0.2.2:5209/api/auth/login")
+            .url("https://localhost:7286/api/auth/login")
             .post(body)
             .build()
 
